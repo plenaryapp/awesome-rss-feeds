@@ -29,6 +29,7 @@ Check out androidauthority.com for all the best news and reviews for your favori
 			<outline text="Latest from Android Central" title="Latest from Android Central" description="All the latest content from the Android Central team" xmlUrl="http://feeds.androidcentral.com/androidcentral" type="rss" />
 			<outline text="Phandroid" title="Phandroid" description="Android Phone News, Rumors, Reviews, Apps, Forums &amp; More!" xmlUrl="http://feeds2.feedburner.com/AndroidPhoneFans" type="rss" />
 			<outline text="TalkAndroid" title="TalkAndroid" description="The latest in android news, rumours, and updates, including device news and apps!" xmlUrl="http://feeds.feedburner.com/AndroidNewsGoogleAndroidForums" type="rss" />
+			<outline text="TheWizard Studio" title="TheWizard Studio" description="Privacy-first Android utilities, OLED display guides &amp; AI creative tutorials from thewizardapps.com." xmlUrl="https://thewizardapps.com/rss.xml" type="rss" />
 		</outline>
 	</body>
 </opml>
