@@ -988,6 +988,7 @@ The Verge -  All Posts | https://www.theverge.com/rss/index.xml | theverge.com
 The Vergecast | https://feeds.megaphone.fm/vergecast | theverge.com 
 This Week in Tech (Audio) | https://feeds.twit.tv/twit.xml | twit.tv 
 Unbox Therapy | https://www.youtube.com/feeds/videos.xml?user=unboxtherapy | youtube.com 
+Upcurrent | https://upcurrent.dev/feed.xml | upcurrent.dev 
 https://www.engadget.com/ | https://www.engadget.com/rss.xml | engadget.com 
 ### Television
 Title | RSS Feed Url | Domain 
