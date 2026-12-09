@@ -964,6 +964,7 @@ blog – Feld Thoughts | https://feld.com/archives/tag/blog/feed | feld.com
 Title | RSS Feed Url | Domain 
 -------|------------------|---------- 
 Accidental Tech Podcast | https://atp.fm/rss | atp.fm 
+AI Pulse | https://aipulsetoday.com/feed.xml | aipulsetoday.com 
 Analog(ue) | https://www.relay.fm/analogue/feed | relay.fm 
 Ars Technica | http://feeds.arstechnica.com/arstechnica/index | arstechnica.com 
 CNET | https://www.youtube.com/feeds/videos.xml?user=CNETTV | youtube.com 
