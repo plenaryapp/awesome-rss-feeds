@@ -1017,6 +1017,7 @@ Lonely Planet Travel News | https://www.lonelyplanet.com/news/feed/atom/ | lonel
 NYT > Travel | https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml | nytimes.com 
 Nomadic Matt's Travel Site | https://www.nomadicmatt.com/travel-blog/feed/ | nomadicmatt.com 
 Travel - The Guardian | https://www.theguardian.com/uk/travel/rss | theguardian.com 
+ChinaAbroadGuide | https://chinaabroadguide.com/rss.xml | chinaabroadguide.com 
 ### UI / UX
 Title | RSS Feed Url | Domain 
 -------|------------------|---------- 
