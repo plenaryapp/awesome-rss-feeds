@@ -970,6 +970,7 @@ CNET | https://www.youtube.com/feeds/videos.xml?user=CNETTV | youtube.com
 CNET News | https://www.cnet.com/rss/news/ | cnet.com 
 Clockwise | https://www.relay.fm/clockwise/feed | relay.fm 
 Gizmodo | https://gizmodo.com/rss | gizmodo.com 
+grep.tips | https://www.grep.tips/articles/feed.xml | grep.tips 
 Hacker News | https://news.ycombinator.com/rss | news.ycombinator.com 
 Lifehacker | https://lifehacker.com/rss | lifehacker.com 
 Linus Tech Tips | https://www.youtube.com/feeds/videos.xml?user=LinusTechTips | youtube.com 
