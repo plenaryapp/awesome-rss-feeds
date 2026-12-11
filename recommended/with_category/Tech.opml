@@ -17,6 +17,7 @@
 			<outline text="Crunch Hype" title="Crunch Hype" description="Tech Crunch is a free Digital Marketing Site. The main goal of this site is to provide quality tutorials, tips, courses, tools and other resources that allows anyone to work online and master digital marketing based on real case study and deep research." xmlUrl="http://feeds.feedburner.com/TechCrunch" type="rss" />
 			<outline text="Engadget - Technology News &amp; Expert Reviews" title="Engadget - Technology News &amp; Expert Reviews" description="Breaking news from the worlds of technology and entertainment, and expert reviews of the latest consumer tech products." xmlUrl="https://www.engadget.com/rss.xml" type="rss" />
 			<outline text="Gizmodo" title="Gizmodo" description="The Future Is Here" xmlUrl="https://gizmodo.com/rss" type="rss" />
+			<outline text="grep.tips" title="grep.tips" xmlUrl="https://www.grep.tips/articles/feed.xml" htmlUrl="https://www.grep.tips" type="rss" />
 			<outline text="Hacker News" title="Hacker News" description="Links for the intellectually curious, ranked by readers." xmlUrl="https://news.ycombinator.com/rss" type="rss" />
 			<outline text="Lifehacker" title="Lifehacker" description="Do everything better." xmlUrl="https://lifehacker.com/rss" type="rss" />
 			<outline text="Linus Tech Tips" title="Linus Tech Tips" description="" xmlUrl="https://www.youtube.com/feeds/videos.xml?user=LinusTechTips" type="rss" />
