@@ -535,7 +535,8 @@ Title | RSS Feed Url | Domain
 All News | https://www.investing.com/rss/news.rss | investing.com 
 Bloomberg Quicktake | https://www.youtube.com/feeds/videos.xml?user=Bloomberg | youtube.com 
 Breaking News on Seeking Alpha | https://seekingalpha.com/market_currents.xml | seekingalpha.com 
-Business Insider | https://www.youtube.com/feeds/videos.xml?user=businessinsider | youtube.com 
+Business Insider | https://www.youtube.com/feeds/videos.xml?user=businessinsider | youtube.com
+China Industry Intel | https://chinaindustryintel.com/feed/ | chinaindustryintel.com 
 Duct Tape Marketing | https://ducttape.libsyn.com/rss | ducttapemarketing.com 
 Economic Times | https://economictimes.indiatimes.com/rssfeedsdefault.cms | economictimes.indiatimes.com 
 Forbes - Business | https://www.forbes.com/business/feed/ | forbes.com 
