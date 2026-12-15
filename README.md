@@ -77,6 +77,10 @@ Category | OPML | OPML (without category) <sup>[What's this?](#with-category-and
 [UI / UX](#UI--UX) | [UI / UX.opml](https://raw.githubusercontent.com/spians/awesome-RSS-feeds/master/recommended/with_category/UI%20-%20UX.opml) | [UI / UX.opml](https://raw.githubusercontent.com/spians/awesome-RSS-feeds/master/recommended/without_category/UI%20-%20UX.opml)
 [Web Development](#Web-Development) | [Web Development.opml](https://raw.githubusercontent.com/spians/awesome-RSS-feeds/master/recommended/with_category/Web%20Development.opml) | [Web Development.opml](https://raw.githubusercontent.com/spians/awesome-RSS-feeds/master/recommended/without_category/Web%20Development.opml)
 
+### More OPML collections
+
+- [Tech blog feeds as OPML](https://github.com/gmit3/curious-engineer-opml) - one OPML file for each of 88 topics (C++, Rust, databases, security, retro computing...) from [The Curious Engineer](https://curiousengineer.eu/), an index of about 12,400 tech blogs. Refreshed weekly.
+
 ## Country Sources
 
 ### 🇦🇺 Australia
