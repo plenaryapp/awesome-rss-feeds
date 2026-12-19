@@ -42,6 +42,7 @@
 			<outline text="Live Hindustan Rss feed" title="Live Hindustan Rss feed" description="www.livehindustan.com delivers news and information on the latest top stories, Videsh, Desh, Cricket, Entertainment, Business, Life Style, Editors Artical and other related local news." xmlUrl="https://feed.livehindustan.com/rss/3127" type="rss" />
 			<outline text="देश | दैनिक भास्कर" title="देश | दैनिक भास्कर" description="News in Hindi(हिन्दी में समाचार), Hindi News(हिंदी समाचार): देश के सबसे विश्वसनीय अख़बार पर पढ़ें ताज़ा ख़बरें। पढ़ें देश, विदेश, बॉलीवुड, लाइफस्टाइल और राजनीती की ब्रेकिंग ख़बरें. Read Latest Hindi News, Breaking News at Dainik Bhaskar" xmlUrl="https://www.bhaskar.com/rss-feed/1061/" type="rss" />
 			<outline text="ઈન્ડિયા | દિવ્ય ભાસ્કર" title="ઈન્ડિયા | દિવ્ય ભાસ્કર" description="Latest National News Samachar - Find India\'s latest Samachar and News Headlines today at India\'s No. 1 gujarati news site www.divyabhaskar.co.in." xmlUrl="https://www.divyabhaskar.co.in/rss-feed/1037/" type="rss" />
+			<outline text="tietiy.in — Indian stock market today" title="tietiy.in — Indian stock market today" description="NSE market data news from tietiy.in: the close, FII and DII flows, F&amp;O ban list, expiry dates and company filings. Data and context, not advice." xmlUrl="https://tietiy.in/rss/news.xml" type="rss" />
 		</outline>
 	</body>
 </opml>
